@@ -1,3 +1,5 @@
+
+
 # Quantitative Trading on Cryptocurrency
 
 Different quantitative strategies on the cryptocurrency, where has been verified with real trading.
@@ -9,7 +11,7 @@ cholian.chaoli@gmail.com
 # Table of content
 * [Introduction](#introduction)
 * [Support exchanges](#support-exchanges)
-    * [Binance](#biance)
+    * [Binance](#binance)
 * Strategies
 
     * 🔥:star:[EMA strategy (Finished)](https://github.com/Cholianlll/Quant_Crypto/tree/main/strategies/EMA%20Strategy)
@@ -44,6 +46,3 @@ cholian.chaoli@gmail.com
 | Cross-exchange funding rate arbitrage strategy (Multiple coins) | Medium    | Natural      | -           | 51.23%                      | 10.56%           |
 | Cross-exchange funding rate arbitrage strategy (Single coins) | Low       | Natural      | -           | 5.2%                        | 0.09%            |
 |                                                              |           |              |             |                             |                  |
-
-
-
